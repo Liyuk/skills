@@ -4,32 +4,28 @@ description: Use when auditing project experiences for interviews, promotions, o
 license: MIT
 ---
 
-# 项目经历 Review
+# Experience Review
 
 **Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
-帮助用户把已经发生的工作讲清楚，找到会影响理解和判断的事实缺口。方法来自 Liyuk 的公开成长自查文章，首版是待本人进一步校准的提炼。把已确认的结论写成给读者的材料，用 `eng-reporting`。面试官评估候选人，用 `hiring-assessment`。
+Audit project stories for interviews, promotions, or self-review to surface factual gaps that weaken credibility. Distilled from Liyuk's public career-growth self-audit notes.
 
-## 工作方法
+## Boundaries
 
-确认使用场景、目标岗位或责任范围与材料。用户只交来片段时先审片段；不要把缺少材料当作现实中没有做过。
+- Polishing already settled conclusions for a specific audience -> `eng-reporting`
+- Evaluating candidates as an interviewer or hiring manager -> `hiring-assessment`
 
-围绕一到两个重点案例，检查背景与问题、备选路径、为什么选择、实际行动、结果和证据。按当前责任范围选择深度；小项目、课程和开源经历也能提供证据，不以规模代替判断质量。具体视角按需读 [追问参考](references/review-lenses.md)。
+## Workflow
 
-区分个人负责、团队完成、合作方承担与未经确认的归属。团队指标可以描述团队结果，不能直接证明个人净贡献。数据保留测量口径、基线、时间窗口和归因限制；没有量化结果时保留可核验的定性证据。
+1. **Set context:** Confirm the target scenario (interview, promotion, self-audit), target role/scope, and available material. If the user provides only excerpts, audit the excerpts—never treat omitted details as "never happened."
+2. **Inspect 1–2 focal cases:** Check context & problem, alternatives considered, why this path was chosen, actual actions, results, and proof. Match depth to responsibility scope—small projects, coursework, and open-source work carry real evidence; never substitute scale for judgment quality. Load [Review Lenses](references/review-lenses.md) on demand.
+3. **Separate personal contribution from team results:** Distinguish what the user owned, what the team delivered, what partners handled, and unconfirmed attribution. Team metrics describe team outcomes—they do not automatically prove net personal impact. Preserve metric definitions, baselines, time windows, and attribution limits; keep verifiable qualitative proof when numbers are absent.
+4. **Surface high-leverage gaps only:** Flag the few gaps that actually change a reader's understanding, explain why they matter, and give targeted follow-up questions or evidence to gather. If a case is already solid, say what it supports instead of inventing a quota of critiques. Mark unobserved abilities as "insufficient evidence."
 
-优先指出会改变理解的少量缺口，说明依据和影响，再给能补上它的追问或所需材料。已经清楚的案例可以明确说材料支持什么，不制造固定数量的问题。未观察到某种能力时记为证据不足。
+## Output
 
-## 输出
+Deliver: **what current material supports -> critical gaps -> priority follow-up questions**. Rewrite the narrative only when requested, using strictly source facts and leaving missing details as placeholders—never fabricate motives, scope, impact, numbers, or stories.
 
-给出当前材料能支持的判断、关键缺口与优先追问。只在用户要求修改时另写改稿，并使用原材料中的事实；缺失信息留作待补。不补造动机、负责范围、收益、数字或案例。
+Do not assign universal level scores or derive hire/promote/personality verdicts; role criteria pick review lenses, not universal grades.
 
-不按公司职级给统一分数，不自动推导录用、晋升或人格结论。岗位需求用于选审查视角；它不是通用评级标准。
-
-需要解释方法归属时读 [来源与限制](references/sources.md)。
-
-## 按需深入
-
-需要区分任务情境、具体缺口与下一步时，读 [场景方法](references/method-playbook.md)。需要完整应用或检查错误处理时，读 [构造正反例](references/worked-examples.md)。只处理简单片段时不必加载全部材料。
-
-当从结果主张回到个人实际判断会改变当前判断时，读 [可选书籍视角](references/book-perspectives.md)；它不替代已有方法或触发完整理论报告。
+Load on demand: provenance in [references/sources.md](references/sources.md), scenarios in [references/method-playbook.md](references/method-playbook.md), worked examples in [references/worked-examples.md](references/worked-examples.md), and outcome-to-judgment checks in [Optional Book Perspectives](references/book-perspectives.md).

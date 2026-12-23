@@ -1,6 +1,6 @@
 {
   "name": "liyuk-skills",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "English-first AI agent skills for engineering decisions, leadership, communication, and interpersonal analysis (responds in Chinese when asked in Chinese).",
   "author": {
     "name": "Liyuk"

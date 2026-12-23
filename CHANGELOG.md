@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.7.0 (2026-12-22)
+
+- **Full English-first skill bodies & hard-rule tightening:** Rewrote the remaining 19 `SKILL.md` bodies in concise, high-density English with hard constraints and non-negotiable guardrails surfaced upfront (while keeping automatic Chinese responses when the user writes in Chinese). Trimmed generic boilerplate from blog-distilled skills (`manager-of-managers`, `hiring-assessment`, `new-context-onboarding`, `project-diligence`, `problem-location`).
+- **English-first usage guides (`docs/skills/*.md`):** Updated `scripts/sync_catalog.py` so all 21 generated usage guides match the English default README while preserving invocation and provenance details.
+- **Stricter CI audit:** Extended `scripts/audit_descriptions.py` to enforce English-first `SKILL.md` bodies alongside frontmatter triggers and character budgets.
+
 ## 0.6.0 (2026-12-22)
 
 - **English-first entrypoints & automatic Chinese responses:** Standardized all 21 `SKILL.md` frontmatter descriptions (concise `Use when ...` triggers with balanced character budgets), `agents/openai.yaml` metadata (`display_name_en` + `short_description_en`), and `.claude-plugin` manifests in English, while adding an explicit language-matching rule so every skill responds in Chinese whenever the user writes in Chinese.

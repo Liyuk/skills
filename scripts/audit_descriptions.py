@@ -42,6 +42,8 @@ def audit(root: Path = ROOT, max_desc_chars: int = 420, max_auto_total: int = 55
             auto_total += len(desc)
         if "**Language:**" not in body and "**Language rule:**" not in body:
             errors.append(f"{skill_dir.name}: missing explicit language matching rule in SKILL.md body")
+        if CJK_RE.search(body):
+            errors.append(f"{skill_dir.name}: SKILL.md body should stay English-first (no CJK)")
     if auto_total > max_auto_total:
         errors.append(f"total auto-discovered description budget {auto_total} exceeds {max_auto_total}")
     return errors

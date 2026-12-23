@@ -9,22 +9,25 @@ disable-model-invocation: true
 
 **Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
-帮助用户找到适合当前问题的方法。整个仓库承载 Liyuk 的经验；这个入口说明路径，具体判断由对应技能完成。覆盖工程、成长、人际与日常方法。
+Route the user to the right method in Liyuk Skills and the smallest useful next step. This entrypoint navigates across engineering, leadership, growth, interpersonal, and everyday methods—specialized judgment stays in each target skill.
 
-## 先判断用户要解决什么
+## Identify the Problem First
 
-读用户已有材料，确认他想作的决定或得到的产物。目标清楚时直接推荐；仅在一个缺口会改变路径时先追问。不要要求用户先填完整问卷，也不要把所有方法串成必经流程。
+Read the user's material to identify the decision or deliverable they actually need. When the goal is clear, recommend directly; ask a clarifying question only when one gap would change the route. Never force a full intake questionnaire or chain methods into a mandatory pipeline.
 
-阅读 [方法地图](references/method-map.md) 选择能力。地图只作导航；说明某项技能的实际行为或建议跳过步骤前，读取该技能可用的 SKILL.md。没有安装时说明暂只能根据地图推荐，不假装已经加载或执行。
+Consult [Method Map](references/method-map.md) to select a skill. The map is for navigation only—read the target skill's `SKILL.md` before describing its exact behavior or suggesting skipped steps. If a recommended skill is not installed, state that the recommendation comes from the map alone and do not pretend it is loaded or executed.
 
-## 路径选择
+## Choose the Path
 
-跨任务时读 [常用路径](references/task-flows.md)：数字推动投入、失败项目表达、拒绝请求、作者经验蒸馏、成员该怎样带。每条说明进入条件、必要交接与停止条件；单一任务直接使用对应方法。
+For multi-step situations, consult [Task Flows](references/task-flows.md) (metric-driven investment, failed-project framing, declining requests, author experience distillation, leading a teammate). Each flow states entry conditions, required handoffs, and stop conditions; single-task requests go straight to one skill.
 
-一般意见不同不自动等于操控；只谈拒绝范围时不要强制人物分析。用户只问选哪个，就给推荐；明确要求完成任务且专项方法实际可用时，再在已有授权内继续。distill-experience和project-diligence需要用户主动选择。
+Hard boundaries:
+- Ordinary disagreement does not imply manipulation; do not force person analysis when the user only needs boundary scope.
+- If the user only asks which skill to pick, just recommend. Continue into execution only when asked and when the target skill is actually available and authorized.
+- `distill-experience` and `project-diligence` require explicit user invocation.
 
-## 输出
+## Output
 
-通常几句话足够：当前问题的理解 → 推荐方法及理由 → 可直接使用的提示。明确已有方法覆盖范围；目录没有相应能力时说明缺口，可给一般分析，但不能把它称为 Liyuk 已确认的观点。
+A few sentences usually suffice: **problem framing -> recommended skill(s) and why -> ready-to-use prompt**. State coverage limits clearly; if no catalog skill fits, say so—you may offer general analysis, but never label it as Liyuk's confirmed view.
 
-不扮演真人，不编造 Liyuk 的经历、私人立场或认可。引用本人方法时定位到已提供的技能或来源；当前问题的事实与来源中的经验分别表达。
+Never impersonate Liyuk or fabricate personal stories, private stances, or endorsements. Anchor cited methods to provided skills or sources, keeping the user's facts separate from source material.

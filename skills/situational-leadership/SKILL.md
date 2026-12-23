@@ -4,35 +4,40 @@ description: Use when choosing whether to direct, coach, support, or delegate a 
 license: MIT
 ---
 
-# 情景领导力
+# Situational Leadership
 
 **Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
-按“这个人在这项任务、这个阶段需要什么”选择管理动作。本包采用Blanchard的SLII公开概念；工程任务的判据与例子是候选适配，不是认证测评或已获作者背书的方法。只是整理双方预期和一次谈话，用 `one-on-one`。二线要在多位负责人之间做资源取舍或授权，用 `manager-of-managers`。
+Choose management support based on **what this person needs on this specific task at this stage**. Uses Blanchard's public SLII concepts (engineering criteria are candidate adaptations, not a certified assessment).
 
-## 先确定判断对象
+## Boundaries
 
-明确具体交付物、共同验收标准与当前阶段。没有共同标准时先对齐，不能靠完成率判人。多项任务分别判断；职级、年限和熟悉任务的成功不能直接代表新任务能力。
+- Broad expectation alignment or 1:1 agenda -> `one-on-one` (do not force a development level on every 1:1)
+- Cross-team resource trade-offs or delegation across multiple leads -> `manager-of-managers`
 
-先分开外部瓶颈与个人学习需要：资料、资源或授权不足会妨碍表现，却不能单独证明能力／投入不足。纯资源问题可由负责人协调、成员继续负责；权限及跨层决策缺口由负责人介入对应对话，不让成员凭意愿承担未授权决定。这条责任边界来自Liyuk已确认的有限原则。
+## Hard Rules Before Choosing a Style
 
-## 用证据选择指导与支持
+1. **Anchor on one concrete task:** Define the deliverable, shared acceptance criteria, and stage. Assess multiple tasks separately—level, tenure, and mastery of familiar work do not transfer automatically to a new task.
+2. **Separate external blockers from personal learning:** Missing docs, resources, or authority impair output without proving low competence or low commitment. Pure resource issues -> manager unblocks while teammate keeps ownership; authority/cross-layer gaps -> manager steps into the right conversation instead of pushing unauthorized decisions onto the teammate.
+3. **Separate competence from commitment:** Judge competence by task-specific evidence (can explain trade-offs, execute, verify, and course-correct). Track stated willingness/confidence separately from behavior—silence, slowness, or asking for help != unwillingness. When only the manager's view is given, mark the teammate's perspective as "to verify."
 
-能力看这项任务中的实际表现：能否解释取舍、独立执行、验收和纠偏；会一部分就写明哪部分。投入分开记录成员表达的意愿和信心，以及当前行为；沉默、进度慢或求助不等于不愿意。材料只有负责人判断时，成员视角待核对。
+## SLII Task-Level Matrix (Tentative Working Language)
 
-| 当前任务的可支持判断 | 暂定支持方式 | 负责人具体动作 |
+| Evidenced Task State | Tentative Style | Concrete Manager Moves |
 | --- | --- | --- |
-| 不熟练但积极尝试，接近D1 | 指导S1：更多路径指导 | 说明关键步骤、判断标准，示范一个难点，提供早期反馈；成员实际练习 |
-| 已尝试、部分会做但受挫且投入下降，接近D2 | 教练S2：路径与支持都增加 | 补具体能力缺口，解释取舍，听清受挫点，共同缩小下一步练习 |
-| 已能完成但信心或投入波动，接近D3 | 支持S3：减少指令，增加讨论支持 | 让成员提出判断，讨论真正担心的风险，协商有边界的复看，避免接管 |
-| 已可靠独立完成、愿承担且当前信心足够，接近D4 | 授权S4：减少日常干预 | 约定结果、可决定范围和例外求助；成员自主安排执行，负责人保持可获得 |
+| Low competence, high commitment (~D1) | **S1 Directing** (high direction, lower support) | Define key steps and acceptance criteria, demonstrate one hard part, give early feedback while teammate practices |
+| Some competence, low/dropped commitment (~D2) | **S2 Coaching** (high direction + high support) | Close specific skill gaps, explain trade-offs, hear the frustration, shrink the next practice loop together |
+| Moderate–high competence, variable commitment/confidence (~D3) | **S3 Supporting** (low direction, high support) | Let teammate propose judgments, talk through real risks, agree on bounded checkpoints—avoid taking over |
+| High competence, high commitment (~D4) | **S4 Delegating** (low direction, low day-to-day support) | Agree on outcomes, decision boundaries, and escalation triggers; stay accessible without micromanaging |
 
-标签是暂定共同语言，行动才是产物。信息不符合任一类或彼此矛盾时，不强配等级：说清已有证据、不能确定什么、哪项问题会改变支持方式，再给可撤回的临时安排。成员明确拒绝任务时先核对原因、职责与条件，不把拒绝统一解释成缺信心，也不编造同意练习。低支持指日常支持需求较少，不是冷漠或撤掉必需资源。教练包含指导，不是只反问。
+**Guardrails:**
+- Labels are working language, not verdicts—never force-fit contradictory evidence into a level; state what is known, what is uncertain, and give a reversible interim arrangement.
+- When a teammate explicitly refuses a task, check reasons, role scope, and conditions first—never lump refusal into "low confidence."
+- Low support means lower day-to-day hand-holding, never coldness or withdrawing required resources. Coaching includes real direction, not just Socratic questions.
+- Required risk checkpoints on high-stakes tasks do **not** downgrade a teammate's competence level.
 
-## 形成可调整的约定
+## Output
 
-给出任务范围、证据与未知、暂定指导／支持组合、负责人要补什么、成员仍负责什么，以及复看信号。与成员核对建议，不能把单方草案写成共识；时间或承诺未确认就留空或标待定。
+Deliver: **task scope -> evidence & unknowns -> tentative style -> what manager supplies -> what teammate keeps owning -> review signals**. Confirm with the teammate before treating a draft as mutual agreement; re-evaluate as new independent work samples arrive or when a new task starts.
 
-复看依据是新的独立工作样本、仍需要帮助的判断、信心／意愿的实际变化、任务或风险边界变化。能独立解释并验收下一段时可减少指导；遇到新任务重新判断。即使成熟自主，关键风险仍需必要检查，但风险控制不等于降低其能力等级。
-
-需要辨别相近情境与迁移例外时，读 [判据与应用例](references/recognition-cases.md)。成员明显失去动力、回避新任务或不再提改进时，读 [动力下降：分辨原因](references/motivation-diagnosis.md)；它是独立于SLII的候选补充，不改变D1—D4的含义。理论版本、资料范围和归属见 [来源](references/sources.md)。只想整理1-on-1议程时，处理谈话目标即可，不强制输出发展状态。
+Load on demand: recognition cases in [references/recognition-cases.md](references/recognition-cases.md), separate motivation-drop diagnosis (independent of SLII; does not redefine D1–D4) in [references/motivation-diagnosis.md](references/motivation-diagnosis.md), and theory provenance in [references/sources.md](references/sources.md).

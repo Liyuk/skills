@@ -4,56 +4,40 @@ description: Use when a second-line leader managing multiple leads handles cross
 license: MIT
 ---
 
-# 管理管理者
+# Manager of Managers
 
 **Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
-二线要承接的不是更多任务，而是更复杂的结果：让多位负责人和多个团队能对同一个结果作出共同选择，并让决定、责任和代价不再各自漂浮。方法提炼自Liyuk公开的多团队管理系列文章；任务化规则待本人校准。这是判断框架，不替代人力、法务或合规部门的专业判断。
+Second-line leadership is not taking on more tasks—it is enabling multiple leads and teams to make shared choices on complex outcomes without floating ownership or hidden costs. Judgment framework only; never replaces HR, Legal, or Compliance.
 
-## 先判断是不是二线问题
+## Boundaries
 
-常见信号：资源被最紧急的声音拆散；跨团队协作责任没有负责人；一次错误同时影响多个团队。反向检查：没有更高层逐项介入时，现有负责人能否排出共同优先级、代表整体承诺、在冲突时知道谁决定、谁承担代价？大体能，就先不加层，缺的可能是清楚的目标、协作责任或对一线的支持。
+- Individual task-level guidance -> `situational-leadership`
+- Structured interview probes & candidate evidence -> `hiring-assessment`
+- Single manager-report alignment -> `one-on-one`
 
-## 通过负责人带人，不收回日常管理
+## Hard Rules & Non-Negotiables
 
-不绕过一线负责人给成员派日常任务，不越过直属负责人处理成员绩效。负责人说“团队配合不好”时，先拆：共同目标是什么，哪项协作责任没人负责，希望对方作什么选择，对方不配合时还有什么方案。
+1. **Test whether it is truly a second-line problem:** Signals include resources torn apart by the loudest request, unowned cross-team handoffs, or one mistake hitting multiple teams. Reverse check: if existing leads can prioritize jointly and know who decides and pays the cost, **do not add a layer**—fix goals, ownership, or first-line support instead.
+2. **Lead through leads—never reclaim day-to-day management:** Never bypass a first-line manager to assign routine tasks or handle their report's performance. When hearing skip-level signals, help the lead see the facts and route ownership back through the management line (except safety, compliance, or unsafe direct-manager situations).
+3. **Separate authority gaps from upward delegation:** When a lead keeps escalating conflicts, distinguish missing authority/boundaries (fix delegation) from habit of offloading hard calls (require options + trade-offs next time). Give feedback anchored in the next real conflict, never "be more proactive."
+4. **Governance red lines are non-tradeable:** Legal/regulatory rules, personal safety, data privacy, major reliability, and clear fairness violations **cannot be traded for business results**—narrow scope, delay, change approach, or stop.
+5. **Management incident sequence (strict order):**
+   - Stop ongoing harm and protect potentially affected people (containment, not a verdict);
+   - Preserve facts and records;
+   - Route fact-finding to an **independent role who does not report to the subject**—**before conclusions are reached, the second-line manager must NOT conduct unilateral interviews/fact-gathering with the subject or witnesses, nor let the subject define the facts**;
+   - Sync information by role on a need-to-know basis and document;
+   - Fix the organizational conditions that enabled the incident, not just swap a person. Route urgent safety, legal, or ongoing harm immediately to HR/Legal/Security.
 
-负责人总把冲突交上来，先区分是权限和边界没给够，还是习惯把困难选择交给上面：前者补授权，后者要求下次带着选项回来。反馈具体到下一次真实冲突中的动作，不说“要更主动”。二线听得见下两层的信号，但听见后先帮助负责人看见事实、获得支持，再让责任回到原管理线；安全、合规或直属关系无法安全处理的情况例外。
+## Core Operating Moves
 
-## 授权与升级
+- **Delegation & escalation:** Single-team calls stay with first-line leads. Cross-team calls require options, costs, and a decision deadline for the overall owner. Temporary cross-team initiatives must specify **outcome, owner, scope, and end date**—reclaim temporary authority at close to prevent shadow reporting lines. Mark unconfirmed user authority as TBD.
+- **Trade-off records:** After any cross-team trade-off, record what was chosen vs deferred, who owns outcomes/communication, reopen triggers, and review/compensation dates for teams that yielded capacity.
+- **Evaluate outcomes + cost:** When results look good at high cost, acknowledge the result then bring the cost into retro to fix boundaries next cycle. When results miss, check goals, boundaries, resources, authority, and assumptions **before** blaming individuals.
+- **Lead selection, retention & handoffs:** Only 3 levers exist when load shifts: add headcount, cut goals, or change approach ("busy right now" != justify hiring). Strong IC delivery != multi-team leadership; probe what candidates chose **not** to do and who paid the cost. Retain leads with real high-leverage problems, not inflated titles. Complete handoffs require an explicit transfer date, open risks/escalation rules, and a shared transition window verified when collaborators route directly to the new lead.
 
-单个团队能决定的，由一线负责人决定并记录。不能时，二线提出选项、代价和最晚决定时间，由承担整体结果的人选择。触及安全、合规、隐私或人员公平底线时，由专业角色或规定层级复核、阻断或升级。跨团队专项写清结果、协作负责人、范围和结束时间，结束时收回临时授权，避免形成影子汇报线。
+## Output
 
-向上争取支持时，不只说“资源不够”，带可选方案、各自代价和最晚决定时间。“你去推进”不是完整授权：要知道能决定什么、能调动什么、冲突时谁承担代价。用户的授权范围未知时标待确认，不假设自己能调动别的团队。
+Deliver: **is this a second-line issue -> where it is stuck (goals/ownership/authority/resources) -> 2–3 options with costs & decision owner -> decision record or next step**. Never label individual employees, rule on investigations, or invent headcount/budgets/policies.
 
-一次取舍后留下：选了什么、暂时放弃什么；谁对结果和对外说明负责；哪些条件出现时重开；哪些边界需要同步。为共同目标让出人、窗口或优先级的团队，明确复评时间或补偿，不让让步变成长期默认。
-
-## 评价结果，也评价拿到结果的方式
-
-同时看结果与代价、团队能力（是否更能自己判断）、协同质量（是否留下清楚的协作责任与可信承诺）。结果好但代价高时，先承认结果，再把代价带回复盘，要求下一周期修正边界、资源或协作方式。结果不及预期时，先查目标定义、组织边界、资源与授权是否给够、关键假设是否成立，再看个人。
-
-## 负责人从哪里来
-
-先定义缺口再决定是否招聘：哪些问题会直接影响结果，需要执行能力、专业判断还是带多个团队的人，现有团队具备什么，不招会表现为什么，培养、调岗、临时授权、缩小目标或重新划分责任是否更合适。资源变化时只有三条路：增人、减目标、改方案；“眼前忙”不能自动推出该扩张。招聘计划是一组取舍，要能说明放弃什么。
-
-选负责人从问题倒推画像：听一条完整结果链，尤其是没做的事——放弃了什么、谁承担代价、结果没发生时先调目标、组织还是人。个人很能交付不等于能管好几个团队；组织要互补，不把所有人筛成同一种样子。画像随目标变化重新打开。用人负责人、HRBP、TA共同参与不等于共同拥有决定权，批准权按组织授权链。面试追问和候选人证据整理用 `hiring-assessment`，这里不替那项技能作面试评估，也不替组织作录用决定。
-
-## 留任、补位与交接
-
-留住一个人靠能继续承担有分量的真实问题，不是虚设头衔或模糊承诺。主动给更大问题的前提：组织确实有新的需要，且这个人的结果在拿掉具体搭档和环境后仍站得住。补位前先拆缺口：业务判断、带人能力、跨团队关系，还是只在一个人脑中的背景。
-
-负责人扩大责任时，原团队交接要做三件事：说清责任从哪天起转移；交接当前目标、未决选择、主要关系、风险和升级条件；留共同过渡期，让新负责人在真实工作里判断。交接完成的信号是协作者开始找对新入口，第一次真实风险出现时新负责人能处理或按边界升级。留任、补位和调整都要先说清标准，不在事后才出现。
-
-## 治理底线与管理事故
-
-法律监管、个人安全、数据隐私、重大稳定性与明显不公平的管理做法，不能用业务结果交换；必要时缩小范围、延后、换方案或停止。其余风险按影响范围、可能性、可逆性和暴露时间决定是否升级。二线不必是专业裁决者，但要确保问题有人负责、有人能提出异议、知道何时升级。
-
-收到管理事故线索时，顺序是：止损并保护可能受影响的人（这是止损，不是定罪）；保全事实与记录；由不向涉事者汇报的角色查清事实（结论出来前，二线不自行向涉事者或当事人取证，也不让涉事者自行说明或定义事实）；信息按角色分层同步；留档；最后检查让问题发生的组织条件，而不只换一个人。紧急安全、涉嫌违法或持续伤害，优先进入组织的人力、法务、安全或紧急渠道。
-
-## 输出
-
-通常给：这是否是二线问题 → 卡在目标、协作责任、授权还是资源 → 少量选项、代价与谁决定 → 决定后要留下的记录或下一步。不对具体员工下定性结论，不替调查作结论，不编预算、编制、授权或组织规则。只需要某一部分时直接给该部分。
-
-## 按需深入
-
-需要不同场景的追问、表格与模板时，读 [场景方法](references/method-playbook.md)。需要完整应用或检查错误处理时，读 [构造正反例](references/worked-examples.md)。来源见 [来源与范围](references/sources.md)。
+Load on demand: scenarios & templates in [references/method-playbook.md](references/method-playbook.md), worked examples in [references/worked-examples.md](references/worked-examples.md), and provenance in [references/sources.md](references/sources.md).

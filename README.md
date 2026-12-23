@@ -8,7 +8,7 @@ Reusable AI agent skills for engineering decisions, leadership, communication, a
 
 **Not sure where to start? Ask Liyuk.** This collection turns practical methods into reusable skills for planning, reviews, metrics, retrospectives, communication, experience reviews, relationships, and everyday decisions. Ask Liyuk routes you to a method; each skill handles a focused task.
 
-Current release: **0.6.0**, with 21 skills. **English-first entrypoints and metadata; every skill automatically responds in Chinese when you write in Chinese.** Five engineering skills were migrated from [engineering-decision-skills](https://github.com/Liyuk/engineering-decision-skills), and two relationship skills from [RelationForge](https://github.com/Liyuk/relation-forge) (v1.0.0, with Fast Path / Deep Path progressive disclosure). The remaining methods were distilled from blog posts and other source material. Skills follow the [Agent Skills file format](https://agentskills.io/specification).
+Current release: **0.7.0**, with 21 skills. **All 21 `SKILL.md` prompts, frontmatter descriptions, client metadata, and usage guides are English-first; every skill automatically responds in Chinese when you write in Chinese.** Five engineering skills were migrated from [engineering-decision-skills](https://github.com/Liyuk/engineering-decision-skills), and two relationship skills from [RelationForge](https://github.com/Liyuk/relation-forge) (v1.0.0, with Fast Path / Deep Path progressive disclosure). The remaining methods were distilled from blog posts and other source material. Skills follow the [Agent Skills file format](https://agentskills.io/specification).
 
 ## Installation and invocation
 

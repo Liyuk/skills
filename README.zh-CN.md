@@ -8,7 +8,7 @@
 
 **不确定该从哪开始，就用 Ask Liyuk。** 整个仓库承载个人方法：规划、评审、指标、复盘、表达、经历自查、人际互动与日常选择。Ask Liyuk 帮你选路，各项技能完成具体任务。
 
-当前版本 **0.6.0**：共二十一项技能。**入口描述与客户端元数据以英文为主，所有技能均内置语言自适应规则——用中文提问会自动用中文回答。** 五项工程技能迁自 [engineering-decision-skills](https://github.com/Liyuk/engineering-decision-skills)，两项人际技能同步自 [RelationForge](https://github.com/Liyuk/relation-forge)（v1.0.0，含 Fast Path / Deep Path 渐进式披露），其余从博客等素材提炼。本文件为中文版本，与 [英文 README](README.md) 对应；采用 [Agent Skills 文件格式](https://agentskills.io/specification)。
+当前版本 **0.7.0**：共二十一项技能。**全部二十一项技能的正文、`description`、客户端元数据与使用说明均已统一为精炼英文版，并内置语言自适应规则——用中文提问会自动用中文回答。** 五项工程技能迁自 [engineering-decision-skills](https://github.com/Liyuk/engineering-decision-skills)，两项人际技能同步自 [RelationForge](https://github.com/Liyuk/relation-forge)（v1.0.0，含 Fast Path / Deep Path 渐进式披露），其余从博客等素材提炼。本文件为中文版本，与 [英文 README](README.md) 对应；采用 [Agent Skills 文件格式](https://agentskills.io/specification)。
 
 ## 安装与调用
 

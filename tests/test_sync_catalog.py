@@ -57,7 +57,7 @@ class CatalogSyncTests(unittest.TestCase):
         self.assertIn('Use other-skill instead.', output['README.md'])
         self.assertIn('| 指令 / 技能 | 核心判断 | 改用 | 行为验证 |', output['README.zh-CN.md'])
         self.assertIn('改用 other-skill。', output['README.zh-CN.md'])
-        self.assertIn('证据限定结论', output['docs/skills/sample.md'])
+        self.assertIn('Evidence bounds the conclusion', output['docs/skills/sample.md'])
         self.assertFalse((self.root / 'docs/skills/sample.md').exists())
 
     def test_readme_and_usage_docs_show_both_client_invocations(self):

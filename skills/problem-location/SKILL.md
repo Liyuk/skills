@@ -4,48 +4,47 @@ description: Use when a plausible solution failed to fix the issue or discussion
 license: MIT
 ---
 
-# 问题定位
+# Problem Location
 
 **Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
-把“正确但没用”的方案拉回它真正要回答的问题：先让材料可被共同检查，再找联系、区分表层与底层，最后看方案是否对准底层约束。方法提炼自Liyuk公开的五镜法与思维训练文章；下面的执行规则是任务化适配，仍待本人使用校准。
+Pull "correct-sounding but ineffective" solutions back to the real constraint: make the material jointly inspectable, find the linking mechanism, separate surface from root, and test whether the proposal actually moves the root constraint. Distilled from Liyuk's public Five-Lens thinking notes.
 
-## 先让材料可被检查
+## Boundaries
 
-把材料拆成四格：结论、证据、假设、下一步。某一格写不出来时，先补证据或缩小问题，不把文字写长。别人应能指出自己不同意的是哪一格。
+- Quantifiable metric definitions, experiments, or data anomalies -> `metric-decision`
+- Multi-party authority deadlocks -> `conflict-alignment`
+- Learning from completed work -> `management-retro`
+- Reviewing an already written proposal -> `tech-review`
+- Concrete deception, coercion, or threats -> `interaction-risk-analysis`
 
-用户只给一句抱怨时，先复述可能的一到三个问题并确认重点，再压缩成“在什么场景，谁遇到什么障碍，造成什么影响；准备验证或改变什么”。只追问会改变定位的缺口，不要求填完整问卷。
+## Workflow
 
-骨架服从任务：作选择用目标—选项—取舍—建议；排查用现象—范围—假设—验证；推进用状态—阻塞—决定—下一步。拆解要不重不漏，但拆完后按假设排序，先验证最可能的一两个，不平均用力。小样本归纳写成“目前有N个样本”，不当作规律。
+### 1. Make Material Jointly Inspectable (4-Box Split)
+Split raw material into **Conclusion | Evidence | Assumptions | Next Step**. If a box cannot be filled, gather evidence or narrow scope instead of writing longer prose—anyone should be able to point to the exact box they disagree with.
 
-## 用五镜找联系
+- For a one-line complaint: restate 1–3 candidate problems to confirm focus, then compress into *"In what context, who hits what obstacle, causing what impact, and what are we testing/changing?"* Never force a full questionnaire.
+- Match skeleton to task: choice (`Goal -> Options -> Trade-offs -> Recommendation`), debugging (`Symptom -> Scope -> Hypotheses -> Verification`), execution (`Status -> Blockers -> Decisions -> Next Step`).
+- Rank hypotheses and test the top 1–2 first; label small-sample induction explicitly as "N samples so far," never as a law.
 
-只用会改变判断的镜，不机械走满五步：
+### 2. Find the Link with the Five Lenses (Use Only What Moves the Judgment)
+- **Causality:** Ask *why* recursively; chronology or correlation only justifies investigation, never proves cause.
+- **Duality:** Lay out both poles; beware forcing a spectrum into a binary.
+- **Dialectics:** Step outside both sides to ask what verifiable objective fact settles it ("both A and B" without a fact is not a conclusion).
+- **Stance:** What each party aims to achieve or fears losing in their role—stick to stated/observed behavior; mark absent parties' motives TBD.
+- **Interests:** Who bears the cost and who benefits—one explanatory dimension, never proof of bad faith or universal scheming.
 
-- 因果：一层层追问为什么。相关或时间先后只说明值得调查，不证明谁导致谁。
-- 二元：把正反两面都摆出来。警惕把连续谱硬切成两类。
-- 辩证：跳出双方，问可验证的客观事实是什么。“既对立又统一”而指不出事实，不算结论。
-- 立场：各方在自己位置上要达成什么、怕失去什么。只写材料中的陈述与行为，缺席者的目的标为待确认。
-- 利益：真正的原因与谁承担、谁获益。利益只是解释动机的一个维度，不能推出“所有人都在算计”，也不能证明主观意图。
+Output of this step: **one named link** showing how a single constraint explains multiple surface symptoms.
 
-产物是一条被指认的联系：某个约束通过某个机制，同时解释了多个表层症状。
+### 3. Separate Surface from Root
+- **Swap-solution test:** If you swap the surface fix, does the problem persist? If yes, you are not at the root.
+- **Write a falsifiable root statement** plus what evidence would prove you wrong. When evidence is thin, keep **two competing hypotheses + the smallest discriminating check**—never declare a root cause before investigating.
 
-## 区分表层与底层
+### 4. Check Solution Alignment
+Does the fix alter the root constraint or merely suppress symptoms? What does it trade away? Can actions break into verifiable, assignable units (owner, metric, time) with a clear stop condition? For Top-K ranking, state goal, time window, and criteria first—and explicitly name what is **not** being done.
 
-换方案测试：只换掉表层方案，问题是否仍在？还在就没到底层。反问测试：追问“为什么这是问题”“他的目的和需求是什么”“真正原因和谁的利益”，问到不能再问的一层。
+## Output
 
-写一条可反驳的底层问题陈述，并写明什么证据出现会承认判断错了。证据不足时，保留两个竞争假设和能区分它们的最小调查；先调查，再下结论，不宣布根因已经找到。论证站不住时，指出塌在数据、推理依据还是没考虑反面。
+Default: **4-Box breakdown -> linking mechanism -> falsifiable root statement & disconfirming evidence -> alignment check & next check** (compress to blocker + evidence + next step for short answers). If the root is already found and aligned, confirm it cleanly instead of manufacturing issues. Critique plans, never character.
 
-## 检查方案是否对准
-
-方案改变的是底层约束，还是只把症状压下去？为了它放弃了什么？行动能否落成可验证、可分配的颗粒（对象、指标、时间）？做到什么程度可以停？多项事情排序时，先说清目标、时间范围和衡量标准，再排前K项，并说明不做什么。
-
-## 输出
-
-通常给：四格命题 → 有用的联系 → 底层问题陈述及反驳条件 → 方案对准检查与下一步调查。用户要短答时压缩为卡点、依据和下一步。已经找到底层且方案对准时直接确认，不为套方法制造问题。
-
-五镜是启发式，不替代领域事实和一手信息。追问方案，不追问人格；不给缺席者定动机。数据充足、可量化的问题，指标口径与实验交给 `metric-decision`；多方权限死结用 `conflict-alignment`；已经完成的工作要决定下次保留或停止什么，用 `management-retro`；评审一份已写好的方案用 `tech-review`。有具体欺骗、胁迫或威胁线索交给 `interaction-risk-analysis`。
-
-## 按需深入
-
-需要工具归位、典型误用或不同场景的处理时，读 [场景方法](references/method-playbook.md)。需要完整应用或检查错误处理时，读 [构造正反例](references/worked-examples.md)。来源与归属见 [来源与范围](references/sources.md)。
+Load on demand: scenarios in [references/method-playbook.md](references/method-playbook.md), worked examples in [references/worked-examples.md](references/worked-examples.md), and provenance in [references/sources.md](references/sources.md).
