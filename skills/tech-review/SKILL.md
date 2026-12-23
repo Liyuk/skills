@@ -14,6 +14,7 @@ Judge whether an existing proposal is strong enough to support the current decis
 
 - Shaping a roadmap or investment choice from scratch -> `tech-planning`
 - Auditing metric definitions, comparability, or unexpected shifts -> `metric-decision`
+- Questioning whether the underlying problem is real or whether a plausible proposal misses the root constraint -> `problem-location`
 - Learning from completed work -> `management-retro`
 - Rewriting settled conclusions for an audience -> `eng-reporting`
 

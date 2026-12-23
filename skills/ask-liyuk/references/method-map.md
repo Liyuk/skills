@@ -1,26 +1,26 @@
-# 方法地图
+# Method Map
 
-由 catalog/skills.json 生成。表格用于导航；推荐前读取实际可用的技能入口。常用路径见 [任务路径](task-flows.md)。
+Generated from `catalog/skills.json`. Use this table for navigation; read the target skill's `SKILL.md` before describing exact behavior or skipping steps. Multi-step paths live in [Task Flows](task-flows.md).
 
-| 用户任务 | 方法 | 边界与关键判断 |
+| User Task | Skill | Boundary & Core Judgment |
 | --- | --- | --- |
-| 形成未来投入、路线图或比较工程投资 | tech-planning | 已有方案够不够支持决定，用tech-review。 技术动作必须对应业务结果与能力缺口，并比较继续现状等选择 |
-| 已有架构、迁移、试点或采纳方案需要评审 | tech-review | 从空白选择投资用tech-planning，数字本身的可信度用metric-decision。 只报告有依据且会影响决定的问题，足够好可以通过 |
-| 定义指标，解释变化或判断数字支持什么行动 | metric-decision | 它核对数字证据；较广方案审查用tech-review。症状还没形成可检验的问题用problem-location。 口径与可比性未确认前，指标变化不能直接充当成果或因果证据 |
-| 完成的项目、周期或事故需要形成学习 | management-retro | 已有结论的表达用eng-reporting。症状或指责还没形成可检验的问题时先用problem-location。 分清事实、解释与下一轮动作，不把事后解释写成根因 |
-| 整理纪要、已有结论、成果和自评材料 | eng-reporting | 经历是否有证据用experience-review，原因未形成用management-retro。 先确定读者要作的决定，表达不能强化未知或补造收益 |
-| 已有面试、晋升或自查经历需要审阅 | experience-review | eng-reporting组织表达，本技能检查经历与证据。面试官评估候选人用hiring-assessment。 团队结果与个人贡献分开，材料缺口不等于没有能力 |
-| 作者想将自己的经历与判断变成可复用方法 | distill-experience | 已发生工程工作的学习用management-retro；这里还要形成方法。 事实、解释与方法分开，明确确认只覆盖对应条件 |
-| 理解自述、聊天、个人介绍或虚构角色 | person-deep-analysis | 有具体付款、凭证或威胁风险用interaction-risk-analysis。 按材料形成有限解释，单一片段不能补成稳定人格 |
-| 有具体可疑要求、欺骗、胁迫或霸凌线索 | interaction-risk-analysis | 一般人物或互动解读用person-deep-analysis。 行动保护不必等到证明恶意，效果和利益不能证明主观意图 |
-| 协作各方对目标、事实或取舍有实质分歧 | conflict-alignment | 怎样表达用conversation-preparation，是否答应用relationship-boundaries。二线在多个团队间取舍与授权用manager-of-managers。 同层资源权限死结停止重复说服，整理材料上升支持 |
-| 想准备一次反馈、请求、拒绝或澄清谈话 | conversation-preparation | 先判断能承担什么用relationship-boundaries。 先澄清，再反馈，最后承诺；草稿和共识是不同状态 |
-| 上下级需要对齐目标、预期、支持或授权 | one-on-one | 选指导、支持或授权方式用situational-leadership；通用谈话表达用conversation-preparation。刚进入新环境、需要先获取信息用new-context-onboarding。 先有共同验收标准；纯资源问题可保留成员负责，权限缺口负责人介入 |
-| 决定一项任务该给多少指导、教练、支持或授权，或任务状态变化 | situational-leadership | 整理谈话与双方预期用one-on-one；本项选择管理支持方式，不给人格或整体绩效等级。二线管理多位负责人的资源与授权用manager-of-managers。 同一个人按任务分别判断；能力投入与组织权限分开，支持随证据调整 |
-| 面对求助、推荐、介绍、信息分享或承诺调整 | relationship-boundaries | 确定范围后，需要谈话草稿再用conversation-preparation。 介绍渠道与能力背书分开，拒绝不要求补偿性帮助 |
-| 选择通用、定制或体验礼物方向 | gift-planning | 关系表达规划不自动购买、订票或联系别人。 先确认需求再设计惊喜，未知偏好不靠身份标签填补 |
-| 方案正确却没解决问题，或讨论停在症状与互相指责 | problem-location | 指标口径与实验用metric-decision，多方权限死结用conflict-alignment，已完成工作的复盘用management-retro。 先让材料可被共同检查，再区分表层与底层；没有调查不宣布根因 |
-| 判断创业项目或新业务是否成立、该不该继续投入 | project-diligence | 数字本身是否可信用metric-decision；法律与税务问题交专业人士。 画布查自洽、路演是说服、尽调才独立验证；假设不能讲成事实 |
-| 刚进入陌生团队、业务或系统，或要带新人、写入门概览 | new-context-onboarding | 选具体任务的支持方式用situational-leadership，与主管对齐预期用one-on-one。 信息不足不等于能力不足；先获取信息，再汇报，再要资源 |
-| 多位一线负责人之间的资源取舍、授权升级、负责人来源与交接 | manager-of-managers | 单个成员的任务支持用situational-leadership，面试证据用hiring-assessment；具体人事与法律处理交专业角色。 决定、责任和代价要一起落地；安全合规公平不能用结果交换 |
-| 用人方或面试官定义岗位缺口、追问项目、整理面试与定级证据 | hiring-assessment | 候选人检查自己的经历用experience-review；不以受保护特征为评估依据。 反馈分事实、推断与偏好；潜力是开放假设，不是标签 |
+| Prioritize engineering capacity, trade-offs, and review checkpoints | tech-planning | To judge whether an existing proposal can support a decision, use tech-review. Tie technical work to business outcomes and capability gaps; compare it with keeping the status quo. |
+| Audit an existing proposal for evidence, risks, and decision readiness | tech-review | To choose an investment from a blank slate, use tech-planning. To judge whether a number itself is trustworthy, use metric-decision. Report only evidence-backed issues that affect the decision; pass proposals that are good enough. |
+| Validate metric definitions, comparability, and measurement evidence | metric-decision | It checks numeric evidence. For a broader proposal review, use tech-review. When symptoms are not yet an inspectable problem, use problem-location. Until definitions and comparability are confirmed, metric changes are not outcome or causal evidence. |
+| Separate chronology from evidenced cause in completed engineering work | management-retro | To express a conclusion that is already formed, use eng-reporting. When symptoms or blame are not yet an inspectable problem, use problem-location first. Separate facts, explanations, and next actions; do not treat hindsight as root cause. |
+| Turn notes and settled conclusions into clear updates without inflating evidence | eng-reporting | To check whether an experience claim is evidenced, use experience-review. When the cause is not yet formed, use management-retro. Identify the reader’s decision first; do not strengthen uncertain claims or invent benefits. |
+| Audit project stories for personal contribution, trade-offs, and proof | experience-review | eng-reporting organizes the wording; this skill checks the experience and its evidence. Interviewers assessing a candidate use hiring-assessment. Separate team outcomes from personal contribution; missing evidence does not prove a lack of ability. |
+| Distill a real experience into a testable method card and candidate skill | distill-experience | To learn from completed engineering work, use management-retro; this skill also turns the experience into a method. Keep facts, interpretations, and methods separate; explicit confirmation applies only to the conditions confirmed. |
+| Evidence-first analysis of profiles, chats, and characters with optional lenses | person-deep-analysis | For concrete payment, credential, or threat risks, use interaction-risk-analysis. Form bounded interpretations from the available material; one interaction cannot establish a stable personality. |
+| Deconstruct suspicious interactions, evidence, and safety options without labeling | interaction-risk-analysis | For a general reading of a person or interaction, use person-deep-analysis. Protective action need not wait for proof of malice; impact and benefit do not prove intent. |
+| Resolve project disagreements via shared goals, facts, and decision rights | conflict-alignment | To draft how to say it, use conversation-preparation. To decide whether to agree, use relationship-boundaries. A second-line manager choosing across teams uses manager-of-managers. When a peer-level resource or authority deadlock persists, stop repeating persuasion and seek support with the evidence. |
+| Prepare feedback, clarification, request, or refusal conversations clearly | conversation-preparation | To decide what you can take on first, use relationship-boundaries. Clarify first, give feedback next, and make commitments last; a draft is not agreement. |
+| Structure manager-report 1:1s around expectations, support, risks, and delegation | one-on-one | To choose direction, support, or delegation for a task, use situational-leadership. For general conversation wording, use conversation-preparation. When entering a new context and information comes first, use new-context-onboarding. Set shared acceptance criteria first; keep ownership with the teammate for resource gaps, and involve the manager for authority gaps. |
+| Match directing, coaching, supporting, or delegating to task readiness | situational-leadership | To organize a conversation and both sides' expectations, use one-on-one. This skill chooses the management support for a task and does not assign a personality or overall performance grade. A second-line manager allocating resources and authority across leads uses manager-of-managers. Assess the same person by task; distinguish capability and motivation from organizational authority, and adjust support as evidence changes. |
+| Clarify capacity and responsibility boundaries before accepting or declining requests | relationship-boundaries | After the scope is clear, use conversation-preparation when a conversation draft is needed. Keep introductions separate from endorsements; declining a request does not require compensatory help. |
+| Choose thoughtful gifts or experiences grounded in known preferences and needs | gift-planning | Planning how to express a relationship does not purchase, book, or contact anyone. Understand the recipient’s needs before planning a surprise; do not infer preferences from identity labels. |
+| Cut past surface symptoms to testable underlying constraints | problem-location | For metric definitions and experiments, use metric-decision. For a multi-party authority deadlock, use conflict-alignment. For a retrospective of completed work, use management-retro. Make evidence jointly inspectable, then distinguish symptoms from deeper causes; do not declare a root cause without investigation. |
+| Independently verify startup or new-business assumptions and exit criteria | project-diligence | To judge whether a number itself is trustworthy, use metric-decision. Legal and tax questions go to a qualified professional. Use a canvas to check coherence, a pitch to persuade, and diligence to verify independently; keep assumptions distinct from facts. |
+| Diagnose gaps and map a 90-day plan when entering an unfamiliar scope | new-context-onboarding | To choose support for a specific task, use situational-leadership. To align expectations with a manager, use one-on-one. Limited information does not imply limited ability; learn the context before reporting or requesting resources. |
+| Handle cross-team trade-offs, lead delegation, governance, and escalations | manager-of-managers | For support on one person's task, use situational-leadership. For interview evidence, use hiring-assessment. Specific personnel and legal handling go to the appropriate specialist. Align decisions, responsibility, and consequences; do not trade away safety, compliance, or fairness for outcomes. |
+| Define role gaps, interview probes, and structured candidate evidence | hiring-assessment | A candidate checking their own experience uses experience-review. Protected characteristics are not evaluation criteria. Separate observed facts, inferences, and preferences; treat potential as an open hypothesis, not a label. |

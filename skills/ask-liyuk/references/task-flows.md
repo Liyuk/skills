@@ -1,43 +1,43 @@
-# 常用路径：只走当前需要的段落
+# Common Task Flows: Follow Only What Is Needed Now
 
-本文件是人工维护的任务路径。方法名称与范围以实际入口为准；表格目录来自catalog。技能引用统一用行内代码标记；普通说明文字不作为目录引用校验。
+Manually maintained cross-skill flows. Skill names and scopes follow each `SKILL.md`; the flat index lives in [Method Map](method-map.md). All skill references use inline code so the validator checks them against the catalog.
 
-## 数字推动投入
+## Metric-Driven Investment
 
-用户要判断数字是否支持行动，先`metric-decision`。交接的是测量范围、可比性、可支持解释及关键未知；数字还不可信时停止把它当投资依据。需要选择投入才接`tech-planning`；要审已有提案用`tech-review`；结论已经形成且需要表达才接`eng-reporting`。
+When checking whether a number justifies action, start with `metric-decision` (handoff: scope, comparability, supported explanations, key unknowns). Stop treating the number as investment evidence if it is not yet trustworthy. Continue to `tech-planning` only when choosing capacity allocation, `tech-review` when auditing an existing proposal, or `eng-reporting` when conclusions are settled and only need framing.
 
-## 失败项目写进自评
+## Writing a Failed Project into a Self-Review
 
-还没形成学习时，`management-retro`检查过程和下一轮改进。只要审查已有经历时直接`experience-review`；交接的是个人实际判断、贡献、结果范围和缺口。材料支持的结论已明确，且用户要成稿时接`eng-reporting`。失败不自动证明能力不足，也不必为了写作强制再复盘。
+If lessons are not yet formed, run `management-retro` to separate chronology from evidenced cause. If auditing an existing story, go straight to `experience-review` (handoff: personal judgment, contribution, result scope, gaps). Move to `eng-reporting` once evidence-backed conclusions are ready to draft. Failure does not prove low capability, and writing does not require a forced retro.
 
-## 能否答应、怎样回复
+## Deciding Whether to Accept and How to Reply
 
-先决定承担范围时用`relationship-boundaries`，交接明确能答应、不能背书、已经承诺及待确认事项。用户需要表达再用`conversation-preparation`；只要短稿且边界明确可直接起草。真正项目取舍争议接`conflict-alignment`。具体付款、凭证或威胁风险优先`interaction-risk-analysis`，普通意见不同不触发风险标签。
+Decide your capacity and scope first with `relationship-boundaries` (handoff: what you can accept, cannot endorse, already committed, and TBD). Draft phrasing with `conversation-preparation` only when wording is needed (skip straight to drafting if scope is already clear). Use `conflict-alignment` for real project trade-off disputes. Escalate concrete payment, credential, or threat cues to `interaction-risk-analysis`—ordinary disagreement is not manipulation.
 
-## 把自己的经验做成方法
+## Turning Personal Experience into a Method
 
-建议用户主动调用`distill-experience`。事实可以从已授权材料检索，个人判断与范围由作者确认；交接的是方法卡、来源、构造反例、已确认与候选部分。仅同意整理不代表认可全部泛化，生成草案不代表已发布。方法与现有技能重叠时优先修正已有能力。
+Recommend explicit invocation of `distill-experience` (will not auto-trigger). Facts may come from authorized notes, while personal judgment and scope must be confirmed by the author (handoff: method card, sources, transfer/boundary counterexamples, confirmed vs candidate status). Prefer improving an existing skill over creating an overlapping package.
 
-## 成员该怎样带
+## How to Lead a Teammate on a Task
 
-要选择某项任务的指导、支持或授权方式，用`situational-leadership`，交接具体任务、能力与投入证据、外部瓶颈、暂定动作和复看信号。要准备1-on-1或对齐支持责任，用`one-on-one`；用户只是整理已确认谈话，不强制重新分类。能力判断不能替代授权沟通；资源与权限阻塞时先落实相应支持，不把进度慢直接解释为投入低。
+Choose directing, coaching, supporting, or delegating with `situational-leadership` (handoff: concrete task, competence/commitment evidence, external blockers, tentative style, review signals). Use `one-on-one` to prepare the conversation or align support ownership—do not force re-classification for routine syncs. Resolve resource or authority blockers before interpreting slow progress as low commitment.
 
-## 方案正确却没解决问题
+## Plausible Solution Failed to Fix the Problem
 
-用户只有症状、抱怨或互相指责时，先用`problem-location`：四格命题、五镜、表层与底层的区分，交接的是可反驳的底层陈述及仍需调查的事实。口径、实验或数字可信度问题接`metric-decision`；多方权限死结接`conflict-alignment`。没有材料就不编根因，已经对准底层时直接确认。
+When facing surface symptoms, complaints, or mutual blame, start with `problem-location` (4-box split, Five Lenses, swap-solution test; handoff: falsifiable root statement + next check). Hand off quantifiable metric/experiment questions to `metric-decision`, authority deadlocks to `conflict-alignment`, and reviewing a written proposal to `tech-review`. Never fabricate root causes without evidence.
 
-## 刚进入新环境
+## Entering an Unfamiliar Team or Business
 
-缺方向、信息还是授权不清时，先用`new-context-onboarding`：价值链地图、信息获取顺序、先汇报再要资源。需要和主管对齐预期接`one-on-one`，某项任务该给多少指导与授权接`situational-leadership`，谈话措辞接`conversation-preparation`。不替用户决定职业方向，也不把信息不足当能力不足。
+When direction, information, or authority is unclear, start with `new-context-onboarding` (gap diagnosis, 1-page value-chain map, report-facts-before-asking-for-resources). Hand off manager expectation alignment to `one-on-one`, task-level guidance to `situational-leadership`, and wording to `conversation-preparation`. Never treat missing context as low capability.
 
-## 管理者与梯队
+## Managing Managers & Org Bench
 
-用户是直接管理多位一线负责人的二线时，用`manager-of-managers`：资源取舍、授权与升级、负责人选拔、留任与交接、治理底线。面试与候选人证据接`hiring-assessment`；单个成员某项任务的支持方式接`situational-leadership`；具体人事处理与法律判断交给组织的专业角色，不在这里定性。
+For a second-line leader managing multiple leads, start with `manager-of-managers` (cross-team trade-offs, delegation/escalation, lead selection, retention/handoffs, governance red lines). Hand off structured interview evidence to `hiring-assessment` and individual task support to `situational-leadership`; route HR/legal/compliance investigations to independent org roles.
 
-## 评估候选人或项目
+## Evaluating Candidates or Ventures
 
-用户是面试官或用人方，用`hiring-assessment`整理缺口、追问与证据；用户是候选人想检查自己的经历，用`experience-review`。判断创业项目或新业务是否成立、该不该继续投入，建议用户主动调用`project-diligence`（它不会自动启动），其中的数字可信度先接`metric-decision`。`hiring-assessment`不替组织作录用决定。
+Hiring managers and interviewers use `hiring-assessment` (gaps, probes, facts/inferences/preferences); candidates auditing their own stories use `experience-review`. To vet whether a startup or new business holds up, recommend explicit invocation of `project-diligence` (will not auto-trigger), handing off metric trustworthiness to `metric-decision`. `hiring-assessment` never makes hiring decisions for the org.
 
-## 输出与可用性
+## Output & Availability
 
-通常给当前任务理解、推荐理由、一个可复制的提示即可。输入材料足够且用户要求执行，才按授权继续；问导航的用户得到导航。不能读取或调用专项技能时说明当前范围，不编执行结果。阶段之间只携带会影响后续判断的依据，不把每段输出强制变成长报告。
+Usually deliver: problem framing -> recommended skill(s) -> copy-ready prompt. Continue into execution only when asked, authorized, and the target skill is installed. Pass only decision-changing evidence between stages—never inflate every hop into a long report.
