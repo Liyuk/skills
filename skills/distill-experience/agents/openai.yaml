@@ -1,5 +1,6 @@
 interface:
-  display_name: 蒸馏经验
-  short_description: 与作者把真实经历提炼为候选方法
+  display_name: Experience distillation
+  short_description: Distill a real experience into a testable method card and candidate
+    skill
 policy:
   allow_implicit_invocation: false

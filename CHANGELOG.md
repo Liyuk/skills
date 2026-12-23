@@ -1,14 +1,17 @@
 # Changelog
 
-## Unreleased
+## 0.6.0 (2026-12-22)
 
+- **English-first entrypoints & automatic Chinese responses:** Standardized all 21 `SKILL.md` frontmatter descriptions (concise `Use when ...` triggers with balanced character budgets), `agents/openai.yaml` metadata (`display_name_en` + `short_description_en`), and `.claude-plugin` manifests in English, while adding an explicit language-matching rule so every skill responds in Chinese whenever the user writes in Chinese.
+- **Sync RelationForge v1.0.0 (`bc42283`):** Updated `interaction-risk-analysis` and `person-deep-analysis` with Fast Path vs Deep Path progressive disclosure so routine excerpts stay lightweight and `references/` / `modules/` / `dlc/` load only on demand; updated `catalog/sources.json` fingerprints.
+- **Bundle installer & description auditor:** Added `scripts/install.py` (supports `core`, `engineering`, `leadership`, `interpersonal`, `career`, `all` bundles, `--target claude|codex|agents`, and `--link` symlinks) and `scripts/audit_descriptions.py` (enforced in CI and unit tests).
+- **Frontmatter & repo cleanup:** Removed inconsistent `compatibility` frontmatter keys from `eng-reporting` and `management-retro` so all 21 skill packages share a clean, uniform frontmatter schema.
 - Add a weekly Dependabot configuration for GitHub Actions and pip, grouping minor and patch updates and limiting open pull requests to five.
 - Name neighboring skills in each entrypoint description, and state the handoff in the skill body where the loaded method could otherwise continue.
 - Keep shared evidence-contract and RelationForge reference copies installable inside each skill package, with `shared/` as the only editable source.
 - Stop eng-reporting examples from upgrading a note into a stronger role, benefit, or mechanism than the source contains.
 - Check that README.md and README.zh-CN.md stay paired, that local Markdown links resolve, and that descriptions include the neighboring skills named in the catalog.
 - Make README.md the English default page and keep the Chinese edition at README.zh-CN.md. Generate a Use instead / 改用 column in both catalogs from boundary and boundary_en.
-- Pin relation-forge at 10aaf92. The two interpersonal skills match that commit, including handoffs and `reasoning-with-the-user.md`; the 19 shared references match its `shared/common` tree.
 
 ## 0.5.0 (2026-10-14)
 

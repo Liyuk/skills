@@ -8,16 +8,28 @@ Reusable AI agent skills for engineering decisions, leadership, communication, a
 
 **Not sure where to start? Ask Liyuk.** This collection turns practical methods into reusable skills for planning, reviews, metrics, retrospectives, communication, experience reviews, relationships, and everyday decisions. Ask Liyuk routes you to a method; each skill handles a focused task.
 
-Current release: **0.5.0 / preview**, with 21 skills. Five engineering skills were migrated from [engineering-decision-skills](https://github.com/Liyuk/engineering-decision-skills), and two relationship skills from [RelationForge](https://github.com/Liyuk/relation-forge). The remaining methods were distilled from blog posts and other source material. Newly distilled methods still need real-world use and author calibration. Skills follow the [Agent Skills file format](https://agentskills.io/specification).
+Current release: **0.6.0**, with 21 skills. **English-first entrypoints and metadata; every skill automatically responds in Chinese when you write in Chinese.** Five engineering skills were migrated from [engineering-decision-skills](https://github.com/Liyuk/engineering-decision-skills), and two relationship skills from [RelationForge](https://github.com/Liyuk/relation-forge) (v1.0.0, with Fast Path / Deep Path progressive disclosure). The remaining methods were distilled from blog posts and other source material. Skills follow the [Agent Skills file format](https://agentskills.io/specification).
 
 ## Installation and invocation
 
-Clone the repository, then copy the skills you need for your client. This example installs Ask Liyuk:
+Install directly with the Skills CLI, or clone the repository and use the bundle installer:
+
+```sh
+# Install via Skills CLI (Claude Code, Codex, Cursor, Pi, etc.)
+npx skills add Liyuk/skills --skill ask-liyuk -g -y
+```
+
+Or clone and install by role-based bundle (`core`, `engineering`, `leadership`, `interpersonal`, `career`, or `all`). Use `--link` to symlink so `git pull` keeps skills up to date:
 
 ```sh
 git clone https://github.com/Liyuk/skills.git liyuk-skills
 cd liyuk-skills
+python3 scripts/install.py --bundle core --target claude --link
+# List all bundles and skills:
+python3 scripts/install.py --list
 ```
+
+Manual copy also works for a single skill:
 
 **Claude Code: invoke a file-installed skill with `/name`.**
 

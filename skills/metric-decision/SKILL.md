@@ -1,10 +1,12 @@
 ---
 name: metric-decision
-description: Use when a metric needs definition or validation, a product or engineering metric changes unexpectedly, or measurement evidence must support an action. Do not use it for a broader proposal review (use tech-review), a capacity roadmap (use tech-planning), learning from completed work (use management-retro), rewriting an already settled conclusion (use eng-reporting), or structuring a symptom that is not yet a measurable question (use problem-location).
+description: Use when defining or validating a metric, investigating unexpected metric changes, or grounding an action in measurement. Use tech-review for broader proposals and problem-location when symptoms are not yet measurable.
 license: MIT
 ---
 
 # 指标判断
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 先确认这个数字在测什么、是怎么得到的，再决定它能支持什么行动。一个指标只有在对象、口径、数据质量和决策后果都清楚时，才适合拿来推动决定。
 

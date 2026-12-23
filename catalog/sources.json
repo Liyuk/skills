@@ -313,16 +313,16 @@
     {
       "id": "relation-forge",
       "repository": "https://github.com/Liyuk/relation-forge",
-      "commit": "10aaf92821df8cc5867b1116303c3451bb8b3891",
+      "commit": "bc42283998455dfd07f8fd13677581849b216db7",
       "worktree_modified": false,
       "files": [
         {
           "path": "skills/person-deep-analysis/SKILL.md",
-          "sha256": "cd0f56a5d7f81305e82c557250364c34422109100b79a1bc17493c051de6b70e"
+          "sha256": "132e092061d60dc83a16e35c282e082690774eb7faf12a50647032387e537f46"
         },
         {
           "path": "skills/person-deep-analysis/agents/openai.yaml",
-          "sha256": "d203ef1702d2fedc6f33717b9c1de874e77a6a7f630897e06fdd9b6776f4ab22"
+          "sha256": "208271021adefbb0d827a9e4e0585d2839b15ca2d682890113141b6a9ef22458"
         },
         {
           "path": "skills/person-deep-analysis/dlc/fictional-character-analysis.md",
@@ -426,11 +426,11 @@
         },
         {
           "path": "skills/interaction-risk-analysis/SKILL.md",
-          "sha256": "4317532fa76a785815c42ba55584c348a3b8f0af9e34cf200ee59cda7b6739f1"
+          "sha256": "c0964a6efbcc012adfa9928ed34ac098fef9d4babd36d3c009c67240c358d78e"
         },
         {
           "path": "skills/interaction-risk-analysis/agents/openai.yaml",
-          "sha256": "00e8ec356109bab7b92384aab130ee2c96eb03057c6e303d36547d168ffa01f4"
+          "sha256": "06c379b663c1e7dda788f24bfd76f74424350c80ecd03eb5dd9b4a9fa765f8f4"
         },
         {
           "path": "skills/interaction-risk-analysis/dlc/fictional-character-analysis.md",

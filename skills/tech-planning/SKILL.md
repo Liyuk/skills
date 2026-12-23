@@ -1,10 +1,12 @@
 ---
 name: tech-planning
-description: Use when choosing where limited engineering capacity should go, shaping a technical strategy or roadmap, comparing build, defer, or status-quo options, and turning priorities into scope, dependencies, milestones, and measurable outcomes. Do not use it to review an already written proposal (use tech-review), to validate a metric (use metric-decision), to learn from completed work (use management-retro), or to rewrite settled conclusions (use eng-reporting).
+description: Use when deciding where limited engineering capacity should go, shaping a technical roadmap, or comparing build, defer, and status-quo options. To review an already written proposal, use tech-review.
 license: MIT
 ---
 
 # 技术规划
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 把业务问题和工程约束转成几条真正可以比较的投资选择。规划不是把所有工作排进时间表，而是说明现在做什么、暂缓什么、为什么，以及什么变化会让决定重新打开。
 

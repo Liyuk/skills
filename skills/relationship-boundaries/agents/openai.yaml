@@ -1,3 +1,4 @@
 interface:
-  display_name: 关系与边界
-  short_description: 选择能答应、转介、分享或拒绝的范围
+  display_name: Relationships and boundaries
+  short_description: Clarify capacity and responsibility boundaries before accepting
+    or declining requests

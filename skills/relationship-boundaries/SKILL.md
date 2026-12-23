@@ -1,10 +1,12 @@
 ---
 name: relationship-boundaries
-description: 面对求助、推荐、介绍、隐私分享或持续消耗时，厘清能力、时间和责任边界，选择答应、部分帮助、拒绝或重新协商。范围确定后需要谈话草稿再用 conversation-preparation。不把人际关系当作资源交易。
+description: Use when deciding whether to accept, partially help, decline, or renegotiate favors, referrals, privacy requests, or ongoing drain. Once scope is clear, use conversation-preparation to draft what to say.
 license: MIT
 ---
 
 # 关系与边界
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 在保留双方选择的前提下提供可靠帮助。先判断自己能承担什么，再决定怎样表达。范围已经清楚、需要谈话草稿时，再用 `conversation-preparation`。
 

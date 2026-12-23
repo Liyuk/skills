@@ -1,10 +1,12 @@
 ---
 name: new-context-onboarding
-description: 刚进入陌生团队、业务、系统或领域，需要判断自己缺方向、信息、授权还是支持，画出价值链地图、安排信息获取与汇报顺序、制定新人或带教的90天节奏，或写一份入门概览时使用。选具体任务的支持方式用 situational-leadership，与主管对齐预期用 one-on-one。不替用户决定职业方向，不把信息不足当能力不足。
+description: Use when entering an unfamiliar team, business, or system to diagnose direction, information, authority, or support gaps and build a 90-day plan. Use situational-leadership for task-level guidance and one-on-one to align expectations with a manager.
 license: MIT
 ---
 
 # 新环境入场
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 在陌生环境里先找到“米”，再谈做什么菜。帮助用户把“我没有方向”“我要证明自己”拆成可以下一周去做的事。方法提炼自Liyuk公开的价值链地图、新人咨询、导师与90天计划、产品概览文章；任务化规则待本人校准。
 

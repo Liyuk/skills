@@ -7,8 +7,8 @@
     {
       "name": "liyuk-skills",
       "source": "./",
-      "description": "Liyuk 的个人经验技能集"
+      "description": "Liyuk Skills — engineering decisions, leadership, communication, and interpersonal analysis."
     }
   ],
-  "description": "Liyuk 的工程判断、经历审查与个人经验蒸馏技能"
+  "description": "Liyuk's reusable AI agent skills for engineering judgment, leadership, communication, and experience distillation."
 }

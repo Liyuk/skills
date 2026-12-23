@@ -1,10 +1,12 @@
 ---
 name: problem-location
-description: 当方案看似正确却没解决问题、讨论停在表层症状或互相指责，需要把散乱材料结构化、找出底层约束并检查方案是否对准它时使用；已有方案的评审用 tech-review，指标口径与实验用 metric-decision，多方权限死结用 conflict-alignment，完成工作的复盘用 management-retro。
+description: Use when a plausible solution failed to fix the issue or discussions stay stuck on symptoms and blame, to surface testable root constraints. Use metric-decision for quantifiable metrics, conflict-alignment for authority deadlocks, and management-retro for completed work.
 license: MIT
 ---
 
 # 问题定位
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 把“正确但没用”的方案拉回它真正要回答的问题：先让材料可被共同检查，再找联系、区分表层与底层，最后看方案是否对准底层约束。方法提炼自Liyuk公开的五镜法与思维训练文章；下面的执行规则是任务化适配，仍待本人使用校准。
 

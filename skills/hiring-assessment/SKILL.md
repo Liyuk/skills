@@ -1,10 +1,12 @@
 ---
 name: hiring-assessment
-description: 作为用人方或面试官定义岗位缺口、写岗位介绍、设计面试与项目追问、整理面试证据与定级讨论、判断候选人潜力或复盘招聘时使用；候选人检查自己的经历用experience-review，本技能不替组织作录用决定，也不给候选人人格结论。
+description: Use when a hiring manager or interviewer defines role gaps, writes JDs, designs project follow-ups, structures interview evidence, or debriefs hiring. Use experience-review when a candidate audits their own experience.
 license: MIT
 ---
 
 # 招聘评估
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 招聘要降低的是双方未来合作中的不确定性，不是找出“完美答案”。先把团队要解决的问题说清，再让面试收集能被追问的事实，最后把事实、推断和偏好分开讨论。方法提炼自Liyuk公开的招聘与潜力评估文章；任务化规则待本人校准。
 

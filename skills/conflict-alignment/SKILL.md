@@ -1,10 +1,12 @@
 ---
 name: conflict-alignment
-description: 处理项目或协作分歧，厘清共同目标、事实版本、选择与决策权。怎样表达用 conversation-preparation，是否答应用 relationship-boundaries，二线跨团队取舍与授权用 manager-of-managers。不把意见不同当作人格问题。
+description: Use when resolving project or cross-team disagreements by clarifying shared goals, facts, options, and decision rights. Use conversation-preparation for wording, relationship-boundaries for commitment limits, and manager-of-managers for multi-team trade-offs.
 license: MIT
 ---
 
 # 冲突对齐
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 把“对方不配合”还原成可以协商的对象：要改变什么、各自基于哪些事实、谁能决定什么。怎样把已经决定的范围说出来，用 `conversation-preparation`。还没判断自己能答应什么，用 `relationship-boundaries`。二线要在多个团队之间取舍或授权，用 `manager-of-managers`。
 

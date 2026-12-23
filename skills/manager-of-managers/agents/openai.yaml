@@ -1,3 +1,4 @@
 interface:
-  display_name: 管理管理者
-  short_description: 二线的取舍、授权、梯队与治理底线
+  display_name: Managing managers
+  short_description: Handle cross-team trade-offs, lead delegation, governance, and
+    escalations

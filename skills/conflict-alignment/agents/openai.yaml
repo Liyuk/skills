@@ -1,3 +1,4 @@
 interface:
-  display_name: 冲突对齐
-  short_description: 厘清目标、事实、取舍与决定权
+  display_name: Conflict alignment
+  short_description: Resolve project disagreements via shared goals, facts, and decision
+    rights

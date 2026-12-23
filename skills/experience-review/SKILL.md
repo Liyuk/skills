@@ -1,10 +1,12 @@
 ---
 name: experience-review
-description: 检查用于面试、晋升或自查的项目经历，关注背景、个人贡献、关键取舍、结果与证据。组织已有结论的表达用 eng-reporting；面试官评估候选人用 hiring-assessment。不代编故事或评定人的整体能力。
+description: Use when auditing project experiences for interviews, promotions, or self-review across context, personal contribution, trade-offs, and evidence. Use eng-reporting to polish settled narratives and hiring-assessment when evaluating candidates.
 license: MIT
 ---
 
 # 项目经历 Review
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 帮助用户把已经发生的工作讲清楚，找到会影响理解和判断的事实缺口。方法来自 Liyuk 的公开成长自查文章，首版是待本人进一步校准的提炼。把已确认的结论写成给读者的材料，用 `eng-reporting`。面试官评估候选人，用 `hiring-assessment`。
 

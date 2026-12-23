@@ -1,3 +1,4 @@
 interface:
-  display_name: 工程汇报
-  short_description: 把已有判断写成读者可决策的材料
+  display_name: Engineering communication
+  short_description: Turn notes and settled conclusions into clear updates without
+    inflating evidence

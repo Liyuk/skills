@@ -1,11 +1,12 @@
 ---
 name: eng-reporting
-description: Use when turning notes, meeting records, established project conclusions, or engineering achievements into a management update, project summary, self-review, or promotion narrative without upgrading the evidence. Do not use it to decide why something happened or what to change next (use management-retro), to judge whether an experience claim is evidenced (use experience-review), to judge an unshipped proposal (use tech-review), to choose future capacity (use tech-planning), or to validate a metric (use metric-decision).
+description: Use when turning notes, meeting records, or settled conclusions into a management update, summary, self-review, or promotion narrative without inflating evidence. Use management-retro for cause/learning and experience-review to audit claims.
 license: MIT
-compatibility: 适用于可读取文档、会议纪要、文本笔记和本地参考文件的 Agent 环境。
 ---
 
 # 工程汇报与总结
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 把零散的工程材料整理成读者能快速理解、也能据此判断和行动的文字。它适合汇报、项目总结、自评和晋升材料，也适合把已经完成的复盘结论改写给另一类读者。
 

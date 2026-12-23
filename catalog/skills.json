@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "skills": [
     {
       "name": "ask-liyuk",
@@ -22,7 +22,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "Ask Liyuk",
-      "core_judgment_en": "Identify the decision or deliverable, then follow only the path needed now."
+      "core_judgment_en": "Identify the decision or deliverable, then follow only the path needed now.",
+      "short_description_en": "Route your problem to the right method and next step"
     },
     {
       "name": "tech-planning",
@@ -46,7 +47,8 @@
       "behavior_validation": "needs-retest",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Technical planning",
-      "core_judgment_en": "Tie technical work to business outcomes and capability gaps; compare it with keeping the status quo."
+      "core_judgment_en": "Tie technical work to business outcomes and capability gaps; compare it with keeping the status quo.",
+      "short_description_en": "Prioritize engineering capacity, trade-offs, and review checkpoints"
     },
     {
       "name": "tech-review",
@@ -69,7 +71,8 @@
       "behavior_validation": "structure-only",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Technical review",
-      "core_judgment_en": "Report only evidence-backed issues that affect the decision; pass proposals that are good enough."
+      "core_judgment_en": "Report only evidence-backed issues that affect the decision; pass proposals that are good enough.",
+      "short_description_en": "Audit an existing proposal for evidence, risks, and decision readiness"
     },
     {
       "name": "metric-decision",
@@ -94,7 +97,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "Metric decisions",
-      "core_judgment_en": "Until definitions and comparability are confirmed, metric changes are not outcome or causal evidence."
+      "core_judgment_en": "Until definitions and comparability are confirmed, metric changes are not outcome or causal evidence.",
+      "short_description_en": "Validate metric definitions, comparability, and measurement evidence"
     },
     {
       "name": "management-retro",
@@ -118,7 +122,8 @@
       "behavior_validation": "needs-retest",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Engineering retrospective",
-      "core_judgment_en": "Separate facts, explanations, and next actions; do not treat hindsight as root cause."
+      "core_judgment_en": "Separate facts, explanations, and next actions; do not treat hindsight as root cause.",
+      "short_description_en": "Separate chronology from evidenced cause in completed engineering work"
     },
     {
       "name": "eng-reporting",
@@ -142,7 +147,8 @@
       "behavior_validation": "needs-retest",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "Engineering communication",
-      "core_judgment_en": "Identify the reader’s decision first; do not strengthen uncertain claims or invent benefits."
+      "core_judgment_en": "Identify the reader’s decision first; do not strengthen uncertain claims or invent benefits.",
+      "short_description_en": "Turn notes and settled conclusions into clear updates without inflating evidence"
     },
     {
       "name": "experience-review",
@@ -166,7 +172,8 @@
       "behavior_validation": "needs-retest",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Experience review",
-      "core_judgment_en": "Separate team outcomes from personal contribution; missing evidence does not prove a lack of ability."
+      "core_judgment_en": "Separate team outcomes from personal contribution; missing evidence does not prove a lack of ability.",
+      "short_description_en": "Audit project stories for personal contribution, trade-offs, and proof"
     },
     {
       "name": "distill-experience",
@@ -190,7 +197,8 @@
       "behavior_validation": "needs-retest",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Experience distillation",
-      "core_judgment_en": "Keep facts, interpretations, and methods separate; explicit confirmation applies only to the conditions confirmed."
+      "core_judgment_en": "Keep facts, interpretations, and methods separate; explicit confirmation applies only to the conditions confirmed.",
+      "short_description_en": "Distill a real experience into a testable method card and candidate skill"
     },
     {
       "name": "person-deep-analysis",
@@ -213,7 +221,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Interpersonal analysis",
-      "core_judgment_en": "Form bounded interpretations from the available material; one interaction cannot establish a stable personality."
+      "core_judgment_en": "Form bounded interpretations from the available material; one interaction cannot establish a stable personality.",
+      "short_description_en": "Evidence-first analysis of profiles, chats, and characters with optional lenses"
     },
     {
       "name": "interaction-risk-analysis",
@@ -236,7 +245,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Interaction risk analysis",
-      "core_judgment_en": "Protective action need not wait for proof of malice; impact and benefit do not prove intent."
+      "core_judgment_en": "Protective action need not wait for proof of malice; impact and benefit do not prove intent.",
+      "short_description_en": "Deconstruct suspicious interactions, evidence, and safety options without labeling"
     },
     {
       "name": "conflict-alignment",
@@ -261,7 +271,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Conflict alignment",
-      "core_judgment_en": "When a peer-level resource or authority deadlock persists, stop repeating persuasion and seek support with the evidence."
+      "core_judgment_en": "When a peer-level resource or authority deadlock persists, stop repeating persuasion and seek support with the evidence.",
+      "short_description_en": "Resolve project disagreements via shared goals, facts, and decision rights"
     },
     {
       "name": "conversation-preparation",
@@ -285,7 +296,8 @@
       "behavior_validation": "needs-retest",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Conversation preparation",
-      "core_judgment_en": "Clarify first, give feedback next, and make commitments last; a draft is not agreement."
+      "core_judgment_en": "Clarify first, give feedback next, and make commitments last; a draft is not agreement.",
+      "short_description_en": "Prepare feedback, clarification, request, or refusal conversations clearly"
     },
     {
       "name": "one-on-one",
@@ -310,7 +322,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "One-on-one alignment",
-      "core_judgment_en": "Set shared acceptance criteria first; keep ownership with the teammate for resource gaps, and involve the manager for authority gaps."
+      "core_judgment_en": "Set shared acceptance criteria first; keep ownership with the teammate for resource gaps, and involve the manager for authority gaps.",
+      "short_description_en": "Structure manager-report 1:1s around expectations, support, risks, and delegation"
     },
     {
       "name": "situational-leadership",
@@ -335,7 +348,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "Situational leadership",
-      "core_judgment_en": "Assess the same person by task; distinguish capability and motivation from organizational authority, and adjust support as evidence changes."
+      "core_judgment_en": "Assess the same person by task; distinguish capability and motivation from organizational authority, and adjust support as evidence changes.",
+      "short_description_en": "Match directing, coaching, supporting, or delegating to task readiness"
     },
     {
       "name": "relationship-boundaries",
@@ -359,7 +373,8 @@
       "behavior_validation": "needs-retest",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Relationships and boundaries",
-      "core_judgment_en": "Keep introductions separate from endorsements; declining a request does not require compensatory help."
+      "core_judgment_en": "Keep introductions separate from endorsements; declining a request does not require compensatory help.",
+      "short_description_en": "Clarify capacity and responsibility boundaries before accepting or declining requests"
     },
     {
       "name": "gift-planning",
@@ -382,7 +397,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.4.md",
       "display_name_en": "Gift planning",
-      "core_judgment_en": "Understand the recipient’s needs before planning a surprise; do not infer preferences from identity labels."
+      "core_judgment_en": "Understand the recipient’s needs before planning a surprise; do not infer preferences from identity labels.",
+      "short_description_en": "Choose thoughtful gifts or experiences grounded in known preferences and needs"
     },
     {
       "name": "problem-location",
@@ -405,7 +421,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "Problem diagnosis",
-      "core_judgment_en": "Make evidence jointly inspectable, then distinguish symptoms from deeper causes; do not declare a root cause without investigation."
+      "core_judgment_en": "Make evidence jointly inspectable, then distinguish symptoms from deeper causes; do not declare a root cause without investigation.",
+      "short_description_en": "Cut past surface symptoms to testable underlying constraints"
     },
     {
       "name": "project-diligence",
@@ -428,7 +445,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "Project diligence",
-      "core_judgment_en": "Use a canvas to check coherence, a pitch to persuade, and diligence to verify independently; keep assumptions distinct from facts."
+      "core_judgment_en": "Use a canvas to check coherence, a pitch to persuade, and diligence to verify independently; keep assumptions distinct from facts.",
+      "short_description_en": "Independently verify startup or new-business assumptions and exit criteria"
     },
     {
       "name": "new-context-onboarding",
@@ -451,7 +469,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "New-context onboarding",
-      "core_judgment_en": "Limited information does not imply limited ability; learn the context before reporting or requesting resources."
+      "core_judgment_en": "Limited information does not imply limited ability; learn the context before reporting or requesting resources.",
+      "short_description_en": "Diagnose gaps and map a 90-day plan when entering an unfamiliar scope"
     },
     {
       "name": "manager-of-managers",
@@ -474,7 +493,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "Managing managers",
-      "core_judgment_en": "Align decisions, responsibility, and consequences; do not trade away safety, compliance, or fairness for outcomes."
+      "core_judgment_en": "Align decisions, responsibility, and consequences; do not trade away safety, compliance, or fairness for outcomes.",
+      "short_description_en": "Handle cross-team trade-offs, lead delegation, governance, and escalations"
     },
     {
       "name": "hiring-assessment",
@@ -497,7 +517,8 @@
       "behavior_validation": "instruction-smoke",
       "validation_report": "evals/reports/v0.5.md",
       "display_name_en": "Hiring assessment",
-      "core_judgment_en": "Separate observed facts, inferences, and preferences; treat potential as an open hypothesis, not a label."
+      "core_judgment_en": "Separate observed facts, inferences, and preferences; treat potential as an open hypothesis, not a label.",
+      "short_description_en": "Define role gaps, interview probes, and structured candidate evidence"
     }
   ]
 }

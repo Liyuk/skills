@@ -8,16 +8,28 @@
 
 **不确定该从哪开始，就用 Ask Liyuk。** 整个仓库承载个人方法：规划、评审、指标、复盘、表达、经历自查、人际互动与日常选择。Ask Liyuk 帮你选路，各项技能完成具体任务。
 
-当前版本 **0.5.0 / preview**：共二十一项技能，五项工程技能迁自 [engineering-decision-skills](https://github.com/Liyuk/engineering-decision-skills)，两项人际技能迁自 [RelationForge](https://github.com/Liyuk/relation-forge)，其余从博客等素材提炼。新提炼的方法仍需要真实使用与本人校准。本文件为中文版本，与 [英文 README](README.md) 对应；采用 [Agent Skills 文件格式](https://agentskills.io/specification)。
+当前版本 **0.6.0**：共二十一项技能。**入口描述与客户端元数据以英文为主，所有技能均内置语言自适应规则——用中文提问会自动用中文回答。** 五项工程技能迁自 [engineering-decision-skills](https://github.com/Liyuk/engineering-decision-skills)，两项人际技能同步自 [RelationForge](https://github.com/Liyuk/relation-forge)（v1.0.0，含 Fast Path / Deep Path 渐进式披露），其余从博客等素材提炼。本文件为中文版本，与 [英文 README](README.md) 对应；采用 [Agent Skills 文件格式](https://agentskills.io/specification)。
 
 ## 安装与调用
 
-先克隆仓库，再按客户端复制所需技能。以下以 Ask Liyuk 为例：
+可以直接使用 Skills CLI 安装，或克隆仓库后按角色分组一键安装：
+
+```sh
+# 通过 Skills CLI 安装（支持 Claude Code / Codex / Cursor / Pi 等）
+npx skills add Liyuk/skills --skill ask-liyuk -g -y
+```
+
+或者克隆后使用内置安装脚本按分组安装（`core`、`engineering`、`leadership`、`interpersonal`、`career` 或 `all`），加 `--link` 可软链接以便后续 `git pull` 自动更新：
 
 ```sh
 git clone https://github.com/Liyuk/skills.git liyuk-skills
 cd liyuk-skills
+python3 scripts/install.py --bundle core --target claude --link
+# 查看全部分组和技能：
+python3 scripts/install.py --list
 ```
+
+也可以手动复制单个技能目录：
 
 **Claude Code：用 `/名称` 调用。**
 

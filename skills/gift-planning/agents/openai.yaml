@@ -1,3 +1,4 @@
 interface:
-  display_name: 送礼规划
-  short_description: 匹配关系、场合、需求与预算
+  display_name: Gift planning
+  short_description: Choose thoughtful gifts or experiences grounded in known preferences
+    and needs

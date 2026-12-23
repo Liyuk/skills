@@ -1,10 +1,12 @@
 ---
 name: conversation-preparation
-description: 准备一场反馈、澄清、请求或拒绝的谈话，组织具体观察、影响、请求与可兑现承诺。还没判断自己能承担什么时用 relationship-boundaries。不自动发送消息。
+description: Use when preparing a feedback, clarification, request, or refusal conversation with concrete observations, impact, asks, and kept commitments. If you have not decided what you can take on, use relationship-boundaries first.
 license: MIT
 ---
 
 # 沟通准备
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 帮助用户准备一次真实谈话：先澄清，再反馈，最后才承诺。对方的目标和反应是需要理解的信息，不是可以替对方填写的答案。还没判断自己能承担的范围时，先用 `relationship-boundaries`。
 

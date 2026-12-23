@@ -1,10 +1,12 @@
 ---
 name: gift-planning
-description: 根据关系、场合、预算、已知偏好与实际需求选择礼物方向；适用于送礼规划、定制或体验方案，不按性别、星座或价格代替个人偏好。
+description: Use when choosing a gift direction, custom item, or experience based on relationship, occasion, budget, known preferences, and real needs—never stereotypes or price alone.
 license: MIT
 ---
 
 # 送礼规划
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 先理解人和场景，再选礼物。惊喜可以来自表达与安排，不需要赌对方的私人偏好。
 

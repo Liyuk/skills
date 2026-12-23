@@ -1,7 +1,7 @@
 {
   "name": "liyuk-skills",
-  "version": "0.5.0",
-  "description": "Liyuk 的工程判断、人际互动、沟通与个人经验方法。",
+  "version": "0.6.0",
+  "description": "English-first AI agent skills for engineering decisions, leadership, communication, and interpersonal analysis (responds in Chinese when asked in Chinese).",
   "author": {
     "name": "Liyuk"
   },

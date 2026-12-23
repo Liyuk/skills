@@ -136,7 +136,10 @@ Claude Code 文件安装后用 `/{name}`；Codex 用 `${name}`。Claude Code 插
         interface = meta.setdefault('interface', {})
         if not isinstance(interface, dict):
             raise ValueError(f'{name}: invalid client interface')
-        interface.update(display_name=e['display_name'], short_description=e['short_description'])
+        interface.update(
+            display_name=e.get('display_name_en') or e['display_name'],
+            short_description=e.get('short_description_en') or e['short_description'],
+        )
         policy = meta.setdefault('policy', {})
         if not isinstance(policy, dict):
             raise ValueError(f'{name}: invalid client policy')

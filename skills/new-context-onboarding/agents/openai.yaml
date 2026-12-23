@@ -1,3 +1,4 @@
 interface:
-  display_name: 新环境入场
-  short_description: 画价值链地图，拆出缺信息、授权还是支持
+  display_name: New-context onboarding
+  short_description: Diagnose gaps and map a 90-day plan when entering an unfamiliar
+    scope

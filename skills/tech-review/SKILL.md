@@ -1,10 +1,12 @@
 ---
 name: tech-review
-description: Use when reviewing an existing technical proposal, architecture, migration plan, benchmark, AI adoption plan, or decision brief for evidence, trade-offs, delivery risk, and decision readiness. Do not use it to draft a new roadmap (use tech-planning), to define or investigate a metric (use metric-decision), to learn from completed work (use management-retro), or to rewrite settled conclusions for an audience (use eng-reporting).
+description: Use when reviewing an existing technical proposal, architecture, migration, benchmark, or decision brief for evidence, trade-offs, and delivery risk. Use tech-planning for new roadmaps and metric-decision for metric validity.
 license: MIT
 ---
 
 # 技术方案评审
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 帮助用户判断一份已有方案是否足以支持当前决定。评审不是为了证明评审者更懂，也不是顺手把原文重写一遍；只指出有材料依据、并且会影响决定或交付的问题。
 

@@ -1,11 +1,13 @@
 ---
 name: project-diligence
-description: 判断一个创业项目、新业务或投入方向是否成立、值不值得继续投入时使用：区分商业模式画布的自洽、路演的说服与尽调的独立验证，检查供需关系、当前阶段的关键假设与资源进入退出条件。数字本身是否可信用 metric-decision。不代替法律或税务判断。
+description: Use when evaluating whether a startup, new business, or investment direction holds up under independent verification of supply-demand, key assumptions, and exit criteria. Use metric-decision to verify whether specific numbers are trustworthy.
 license: MIT
 disable-model-invocation: true
 ---
 
 # 项目判断
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 同样是“看一个项目”，目的不同，问题就不同：画布是做给自己看（这生意成立吗），路演是讲给别人听（为什么值得投），尽调是别人来查（到底值不值、值多少）。先说清用户站在哪个视角，再用对应口径判断。方法提炼自Liyuk公开的学习笔记与复盘文章；商业模式画布等是外部公开框架。任务化规则待本人校准。
 

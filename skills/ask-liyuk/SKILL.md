@@ -1,11 +1,13 @@
 ---
 name: ask-liyuk
-description: 根据当前问题，选择 Liyuk Skills 中合适的方法和下一步。只做导航，不代替专项技能完成判断。
+description: Use when unsure which skill in Liyuk Skills fits a problem or when a task spans multiple methods. Routes to the right skill and next step without replacing specialized judgment.
 license: MIT
 disable-model-invocation: true
 ---
 
 # Ask Liyuk
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 帮助用户找到适合当前问题的方法。整个仓库承载 Liyuk 的经验；这个入口说明路径，具体判断由对应技能完成。覆盖工程、成长、人际与日常方法。
 

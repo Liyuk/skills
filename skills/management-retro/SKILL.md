@@ -1,11 +1,12 @@
 ---
 name: management-retro
-description: Use when learning from completed engineering work, a delivery period, or an incident, to separate sequence from evidenced cause and choose what to keep, change, or stop next time. Do not use it to reformat an already settled summary (use eng-reporting), to validate a metric (use metric-decision), to review a proposal that has not been carried out (use tech-review), to choose future capacity (use tech-planning), or to structure a complaint that is not yet an inspectable problem (use problem-location).
+description: Use when learning from completed engineering work, a delivery cycle, or an incident to separate chronology from evidenced cause. Use eng-reporting to rewrite settled conclusions and problem-location to structure vague complaints.
 license: MIT
-compatibility: Works in Agent Skills environments that can read the supplied project notes, records, and references.
 ---
 
 # 工程复盘
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 从已经完成的项目、交付周期或事故中，找出下一次值得改变的地方。复盘关注工作的系统和决策，不是给个人定责，也不是把状态报告换一种格式。
 

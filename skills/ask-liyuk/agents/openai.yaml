@@ -1,5 +1,5 @@
 interface:
   display_name: Ask Liyuk
-  short_description: 根据问题选择方法和必要顺序
+  short_description: Route your problem to the right method and next step
 policy:
   allow_implicit_invocation: false

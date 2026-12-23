@@ -1,10 +1,12 @@
 ---
 name: manager-of-managers
-description: 二线负责人（直接管理多位一线负责人）处理跨团队资源取舍、授权与升级边界、通过负责人带人、负责人选拔与招聘缺口、留任补位与交接、治理底线或管理事故时使用；单个成员某项任务的支持方式用 situational-leadership，单次上下级对齐用 one-on-one，面试证据整理用 hiring-assessment。
+description: Use when a second-line leader managing multiple leads handles cross-team trade-offs, delegation, escalation boundaries, lead selection, retention, or incidents. Use situational-leadership for individual task support and hiring-assessment for interview evidence.
 license: MIT
 ---
 
 # 管理管理者
+
+**Language:** Respond in the user's language (English by default; respond in Chinese when the user writes in Chinese).
 
 二线要承接的不是更多任务，而是更复杂的结果：让多位负责人和多个团队能对同一个结果作出共同选择，并让决定、责任和代价不再各自漂浮。方法提炼自Liyuk公开的多团队管理系列文章；任务化规则待本人校准。这是判断框架，不替代人力、法务或合规部门的专业判断。
 
