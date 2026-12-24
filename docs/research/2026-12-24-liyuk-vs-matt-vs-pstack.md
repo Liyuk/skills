@@ -1,7 +1,7 @@
 # Liyuk/skills、Matt Pocock Skills 与 pstack 横向对比调研（Discussion 报告草稿）
 
 > **调研日期**：2026-12-24  
-> **说明**：本文用于 GitHub Discussions 讨论与项目定位对照。由于当前仓库尚未开启 GitHub Discussions（`hasDiscussionsEnabled: false`），本文先以仓库研究文档形式通过 PR 沉淀，开启 Discussions 后可直接发布为讨论主题。  
+> **说明**：本文用于 GitHub Discussions 讨论与项目定位对照。仓库已开启 GitHub Discussions（`has_discussions: true`），但当前集成凭据无 `discussions: write` 权限，因此先通过本 PR 沉淀报告，维护者可直接复制发布至 [General Discussions](https://github.com/Liyuk/skills/discussions/new?category=general)。  
 > **边界声明**：本报告仅基于三个仓库当前公开的 README、目录结构、许可文件与本仓库既有设计/调研文档进行事实对比，不构成对任一项目总体效果、生产效能或星标原因的实证结论。
 
 ---
@@ -126,7 +126,7 @@
 
 1. **边界确认**：`Liyuk/skills` 是否继续严格保持在“判断、沟通、管理、成长、人际”领域，而在用户需要写代码/验证时仅做自然转交（或推荐 Matt / pstack），不自建编码工作流？
 2. **验证补齐**：目前 21 个技能里有 `7` 个处于 `needs-retest`、`13` 个处于 `instruction-smoke`、`1` 个处于 `structure-only`。后续是否应参考 `pstack` 的盲测 `eval` 思路，优先对这 7 个待重测技能做真实案例对比？
-3. **开启 Discussions**：是否需要由仓库维护者在 GitHub Settings → General → Features 中开启 **Discussions**，以便把此类横向调研、设计权衡与方法校准讨论沉淀到 Discussions？
+3. **讨论沉淀方式**：仓库现已开启 Discussions，后续横向调研、设计权衡与方法校准讨论是否统一以 GitHub Discussions 作为讨论入口，并将定稿结论沉淀到 `docs/research/`？
 
 ---
 
